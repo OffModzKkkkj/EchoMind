@@ -1,0 +1,5 @@
+numpy
+pandas
+spacy
+sentence-transformers
+scikit-learn
