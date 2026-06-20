@@ -3,3 +3,5 @@ pandas
 spacy
 sentence-transformers
 scikit-learn
+
+pytest
